@@ -6,8 +6,8 @@
   "dependencies": {
     "@app/core": "workspace:*",
     "@app/server": "workspace:*",
-    "@better-auth/passkey": "1.7.31",
-    "better-auth": "^1.7.31",
+    "@better-auth/passkey": "1.7.32",
+    "better-auth": "^1.7.32",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "uqr": "^0.1.3"
